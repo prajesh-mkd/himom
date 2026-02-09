@@ -1,0 +1,58 @@
+name: himom
+description: "Himom - Ambient Guardian for Elderly Safety"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  intl_phone_field: ^3.2.0
+
+  # Background Service (Immortal Watchdog)
+  flutter_background_service: ^5.0.5
+  flutter_background_service_android: ^6.2.2
+
+  # Audio Processing
+  flutter_audio_capture: ^1.1.4
+  
+  # Edge AI (TensorFlow Lite)
+  tflite_flutter: ^0.12.1
+  
+  # Cloud AI (Gemini)
+  google_generative_ai: ^0.4.0
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Storage & Utilities
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+  uuid: ^4.3.3
+  flutter_dotenv: ^5.1.0
+
+  # Location / Geofence
+  geolocator: ^12.0.0
+
+  # Sensors (Inactivity Detection)
+  sensors_plus: ^6.1.1
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/models/yamnet.tflite
+    - assets/yamnet_class_map.csv
+    - .env
